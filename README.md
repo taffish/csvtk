@@ -8,6 +8,10 @@ csvtk filters and summarizes CSV and TSV tables and can turn them into charts or
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+**csvtk 0.39.0** provides one program for CSV and TSV tables, Excel conversion and plots. Write `csvtk` before each subcommand, as in `taf-csvtk-v0.39.0-r1 csvtk cut`. A bare `cut` can select the system utility instead.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
